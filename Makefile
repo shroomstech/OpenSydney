@@ -18,7 +18,6 @@ C_SRCS := \
 	core/bin/help.c \
 	core/bin/clear.c \
 	core/bin/echo.c \
-	core/bin/katifetch.c \
 	core/bin/uptime.c \
 	core/bin/pwdc.c \
 	core/bin/about.c \
