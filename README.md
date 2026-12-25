@@ -1,2 +1,5 @@
 # OpenSydney
-An FOSS x86_64 OS written from Scratch with some AI Help (little Vibecoding included)
+
+OpenSydney is an Monolithic x86_64 FOSS Hobby OS
+
+This readme is Very small bcz i don't know what to put here, uhhh just read the AI Policy and Contributing Markdown files
