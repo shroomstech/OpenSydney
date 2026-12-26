@@ -1,9 +1,7 @@
-# OpenSydney - AI Policy
+# OpenSydney — AI Policy
 
-OpenSydney (codename: queenstown) is a open source hobby OS project That you are free to contribute (Read CONTRIBUTING.md)
+OpenSydney (codename: **queenstown**) is an open-source hobby OS project open to community contributions (please read [`CONTRIBUTING.md`](CONTRIBUTING.md) first).
 
-this Project uses AI as an tool, Because the Owner of this Project (Shroomstech) has little to no OSDev Knowledge, the rules of contributing are located at CONTRIBUTING.md and are a must follow
+This project uses AI as a tool, since the project owner (**Shroomstech**) has little to no prior OSDev experience. This policy exists to keep that transparent. All contribution rules in [`CONTRIBUTING.md`](CONTRIBUTING.md) still apply to any AI-assisted work.
 
-this AI Policy is for making Clear that this Project uses AI As an Tool
-
-(Contributers are allowed to extend or change this Markdown file)
+*(Contributors are welcome to extend or update this file.)*

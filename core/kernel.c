@@ -1,6 +1,7 @@
 #include <stdint.h>
 #include "shell.h"
 #include "commands.h"
+#include "isr.h"
 
 #define VGA_MEMORY ((volatile unsigned char*)0xB8000)
 #define VGA_COLS 80
@@ -194,9 +195,11 @@ int shell_poll_char(char *out_c) {
 
 void kernel_main(void) {
     vga_clear(0x07);
-    shell_puts("G'day from OpenSydney v0.1!\n", 0x0F);
-    shell_puts("32-Bit mode is active mate\n", 0x0A);
+    interrupts_init();
+    /*shell_puts("G'day from OpenSydney v0.1!\n", 0x0F);
+    shell_puts("64-bit long mode is active mate\n", 0x0A);*/
 
+    cmd_banner("welcome\n");
     shell_init("sydney> ");
     shell_register_commands();
     shell_run();

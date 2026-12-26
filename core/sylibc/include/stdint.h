@@ -1,16 +1,16 @@
 #ifndef SYLIBC_STDINT_H
 #define SYLIBC_STDINT_H
 
-/* Exact-width integer types for 32-bit x86 (ILP32) */
+/* Exact-width integer types for x86_64 (LP64) */
 typedef signed char        int8_t;
 typedef short              int16_t;
 typedef int                int32_t;
-typedef long long          int64_t;
+typedef long               int64_t;
 
 typedef unsigned char      uint8_t;
 typedef unsigned short     uint16_t;
 typedef unsigned int       uint32_t;
-typedef unsigned long long uint64_t;
+typedef unsigned long      uint64_t;
 
 /* Least-width and fast integer types */
 typedef int8_t             int_least8_t;
@@ -34,8 +34,8 @@ typedef uint32_t           uint_fast32_t;
 typedef uint64_t           uint_fast64_t;
 
 /* Pointer-sized integers */
-typedef int32_t            intptr_t;
-typedef uint32_t           uintptr_t;
+typedef long               intptr_t;
+typedef unsigned long      uintptr_t;
 
 /* Greatest-width integers */
 typedef int64_t            intmax_t;
@@ -50,19 +50,19 @@ typedef uint64_t           uintmax_t;
 #define INT32_MIN   (-2147483647 - 1)
 #define INT32_MAX   2147483647
 #define UINT32_MAX  4294967295U
-#define INT64_MIN   (-9223372036854775807LL - 1LL)
-#define INT64_MAX   9223372036854775807LL
-#define UINT64_MAX  18446744073709551615ULL
+#define INT64_MIN   (-9223372036854775807L - 1L)
+#define INT64_MAX   9223372036854775807L
+#define UINT64_MAX  18446744073709551615UL
 
-#define INTPTR_MIN  INT32_MIN
-#define INTPTR_MAX  INT32_MAX
-#define UINTPTR_MAX UINT32_MAX
+#define INTPTR_MIN  INT64_MIN
+#define INTPTR_MAX  INT64_MAX
+#define UINTPTR_MAX UINT64_MAX
 #define INTMAX_MIN  INT64_MIN
 #define INTMAX_MAX  INT64_MAX
 #define UINTMAX_MAX UINT64_MAX
 
-#define PTRDIFF_MIN INT32_MIN
-#define PTRDIFF_MAX INT32_MAX
-#define SIZE_MAX    UINT32_MAX
+#define PTRDIFF_MIN INT64_MIN
+#define PTRDIFF_MAX INT64_MAX
+#define SIZE_MAX    UINT64_MAX
 
 #endif

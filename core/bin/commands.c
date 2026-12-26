@@ -8,6 +8,7 @@ void shell_register_commands(void) {
     (void)shell_register("pwdc", "Show current path / directory list", cmd_pwdc);
     (void)shell_register("about", "Show OpenSydney version info", cmd_about);
     (void)shell_register("banner", "Print the OpenSydney banner", cmd_banner);
+    (void)shell_register("panic", "Panic the Kernel mate", cmd_panic);
     (void)shell_register("calc", "Evaluate an integer expression", cmd_calc);
     (void)shell_register("meminfo", "Show libc heap usage", cmd_meminfo);
     (void)shell_register("random", "Print pseudo-random numbers", cmd_random);

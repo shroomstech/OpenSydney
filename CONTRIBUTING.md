@@ -1,13 +1,12 @@
-# OpenSydney - Contibuting
+# OpenSydney — Contributing
 
-Hello there, Feel free to contribute to this project<br>
+Hello there! Feel free to contribute to OpenSydney. Before submitting any changes, please follow these rules:
 
-but before you Contribute anything here make sure you follow these rules.<br>
+1. **Safety first** — Check your functions and logs, and thoroughly test anything you add.
+2. **Using AI** — You are free to use AI tools, as long as you verify there are no errors and nothing breaks the system or project. Don't say "the AI did it" when something breaks—you are responsible for every file and change you submit.
+3. **Pull requests** — When your change is finished, test it one last time and fix any bugs that show up. Once it's clean, open a pull request. Not sure how to structure it? Just list what you added or changed, how many tests you ran, and whether you consider it **Stable**, **Buggy**, **Experimental**, or **Unstable / not safe to merge**.
+4. **Guides** — Whenever you add or change a feature, include a short guide explaining how it works and how to use it so maintainers and users know what changed.
 
-Rule 1. Safety first - Check the Function and Logs, And test the Function you have added<br>
-Rule 2. Using AI - You are free to use AI but make sure you don't have any errors. also make sure that the function is not Breaking the System or anything in this project. Don't say "The AI Did it" when something breaks, you are Responsible for the Files and Changes that the AI made<br>
-Rule 3. Pull Requests - Once you think that you are done with the function or change, please test it one last time, and fix the bugs that may appear, if no bugs or errors exist, Feel free to make a Pull Request, Don't know How? don't worry just say what you added/changed,  how many tests you did, and if its either Stable, Buggy, Experimental or Unstable/not safe to add<br>
-Rule 4. Tutorials - if you add/change something then please give a full guide on how to use it, the maintainers and consumers couldn't know how it works if they don't get a tiny tutorial, or if they don't know what got changed or added
-<br><br>
-make sure to follow them. and Happy Contributing<br>
-(Contributers May Change this file)
+Thanks for helping out, and happy contributing!
+
+*(Contributors may edit or expand this file.)*

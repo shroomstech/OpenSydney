@@ -9,7 +9,7 @@
 #define SHELL_ATTR_HEADING 0x0F
 #define SHELL_ATTR_ERROR   0x0C
 
-#define SHELL_DEFAULT_PROMPT "sydney> "
+#define SHELL_DEFAULT_PROMPT "syd> "
 
 /* Weak defaults allow the shell to link standalone; the kernel overrides these. */
 __attribute__((weak)) void shell_putc(char c, unsigned char attr) {
